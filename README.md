@@ -79,6 +79,7 @@ This might sound obvious, but it is worth emphasising in the age of multidiscipl
 
 If you want to make claims beyond your immediate technical contribution, engage with the relevant literature and, where appropriate, with people who have expertise in those areas. Explain the reasoning and mechanisms connecting your contribution to the outcomes you anticipate, and be honest about what you have and have not established, even when you feel strongly about the topic and genuinely wish to contribute. You can discuss potential implications and broader ambitions, but distinguish them from demonstrated findings.
 
+
 ## Finally …
 
 None of this is meant to suggest that there is only one way to write a good paper. We all still make mistakes! These are simply some of what I have learned, some of the mistakes I have made, and some of the patterns I keep noticing when reading and reviewing papers.
@@ -87,11 +88,37 @@ Writing is a skill, and like any other skill, it requires practice, reading, fee
 
 Develop your own message and voice first, and then use LLMs to assist you if you wish, not to replace you.
 
+## **Note added after writing this blog post:** [Avoiding AI Slop or Making Prestigious Venues More Elitist?](https://github.com/nedjmaou/Avoiding-AI-Slop-or-Making-Prestigious-Venues-More-Elitist)
+
+### 10. Your work should be yours, and its authorship should reflect the people who actually made it happen: Do not compromise authorship to navigate the academic publishing system.
+
+I know I am speaking from a privileged position, but I was a student once, too, and I am aware that academic publishing comes with pressures that do not always encourage good research practices. Policies can introduce requirements that are difficult to navigate, particularly for students and early-career researchers.
+
+For example, if a conference or reviewing process requires authors to have contributed to the community through reviewing or other service, you might find yourself struggling to meet these requirements. You might have emailed potential service contributors who did not reply because they are swamped (myself included!). You might therefore be tempted to add someone to your author list simply because they qualify as a service contributor, even if they have not contributed to the research.
+
+**Please do not do this, for your own sake.** Own your work, take pride in what you have done, take responsibility for your contributions, and give credit where it is due. Authorship is not a favour you give to someone in exchange for another favour, a currency, or a way to navigate administrative requirements. It should reflect genuine contributions to the work. Adding "honorary" or "gift" authors undermines the integrity of authorship and contributes to an already widespread problem in academic publishing.
+
 ## A few resources to get you started
 
-There are many useful resources on academic writing. I shared a few in a previous blog post:
+There are many useful resources on academic writing. Here are a few that I recommend, including resources I have shared in previous blog posts.
 
-[Writing a Task Description Paper](https://github.com/nedjmaou/Writing_a_task_description_paper)
+### Advice on academic writing
+- [Tips for Writing NLP Papers](https://medium.com/@vered1986/tips-for-writing-nlp-papers-9c729a2f9e1f) — by Vered Schwartz.
+- [How to Write *ACL Papers](https://github.com/Niko-Group/paper_writing_info) — by Nikos Aletras.
+- [How to Write Gooder](https://dirkhovy.com/post/2025_11_25/) — by Dirk Hovy.
+- [Writing a Task Description Paper](https://github.com/nedjmaou/Writing_a_task_description_paper) — a previous blog post of mine.
+- [Writing an Abstract for Your Research Paper](https://writing.wisc.edu/handbook/assignments/writing-an-abstract-for-your-research-paper/) — University of Wisconsin–Madison.
+- [Presenting Your Research: Writing NLP Papers](https://web.stanford.edu/class/cs224u/2021/slides/cs224u-2021-presenting-part2-handout.pdf) — by Christopher Potts.
+- [How to Write an Okay Research Paper](https://www.youtube.com/watch?v=qNlwVGxkG7Q) — by Sasha Rush (YouTube video).
+
+### Research ethics and reviewing
+
+- [Ethics Reviewer Tutorial](https://aclrollingreview.org/ethicsreviewertutorial) — by ACL Rolling Review (ARR).
+
+### Authorship and publication policies
+
+- [ACL Rolling Review: Author Guidelines](https://aclrollingreview.org/authors) — including authorship and service contributor requirements.
+- [ACL Authorship Changes Policy for ACL Venue Papers](https://www.aclweb.org/adminwiki/index.php/Authorship_Changes_Policy_for_ACL_Venue_Papers) — guidance on authorship and changes to author lists.
 
 ## Acknowledgements
 
